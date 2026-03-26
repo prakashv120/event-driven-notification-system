@@ -1,0 +1,64 @@
+﻿mvn : WARNING: A 
+terminally deprecated 
+method in 
+sun.misc.Unsafe has 
+been called
+At line:1 char:1
++ mvn spring-boot:run 
+> run_log_final.txt 
+2>&1Check-Content 
+run_log_fin ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (WARNING: A te   
+ rm...has been call    
+ed:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+WARNING: sun.misc.Unsaf
+e::staticFieldBase has 
+been called by com.goog
+le.inject.internal.aop.
+HiddenClassDefiner (fil
+e:/C:/Users/LENOVO/Down
+loads/apache-maven-3.9.
+11-bin/apache-maven-3.9
+.11/lib/guice-5.1.0-cla
+sses.jar)
+WARNING: Please 
+consider reporting 
+this to the 
+maintainers of class co
+m.google.inject.interna
+l.aop.HiddenClassDefine
+r
+WARNING: sun.misc.Unsaf
+e::staticFieldBase 
+will be removed in a 
+future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.example:notification-service >------------------
+[INFO] Building notification-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.353 s
+[INFO] Finished at: 2026-03-08T00:01:44+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Unknown lifecycle phase "Check-Content". You must specify a valid lifecycle phase or a goal in the format <plugin-prefix>:<goal> or <plugin-group-id>:<plugin-artifact-id>[:<plugin-version>]:<goal>. Available lifecycle phases are: pre-clean, clean, post-clean, validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy, pre-site, site, post-site, site-deploy. -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/LifecyclePhaseNotFoundException
